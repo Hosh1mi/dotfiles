@@ -1,0 +1,33 @@
+# Installed packages & native/byte compilation caches
+elpa/
+eln-cache/
+*.elc
+*.eln
+
+# Runtime state, backups, auto-saves & cookies
+var/
+auto-save-list/
+eshell/
+url/
+transient/
+history
+places
+places.eld
+recentf
+recentf.eld
+tramp
+bookmarks
+projects
+ido.last
+network-security.data
+session.*
+cookie*
+
+# Machine-local Custom settings
+custom.el
+
+# Editor & OS temporary files
+*~
+\#*\#
+.\#*
+.DS_Store
